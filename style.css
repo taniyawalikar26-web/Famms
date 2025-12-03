@@ -1,0 +1,421 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2% 3%;
+    background-color: white;
+}
+::-webkit-scrollbar
+{
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #ff4d4d;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 50px;
+    font-size: 20px;
+}
+ul i{
+    margin-right: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Times New Roman';
+    font-weight: 700;
+}
+#menubar{
+    display: none;
+}
+.container{
+    width: 100%;
+    height: 90vh;
+    background-image: url('../Images/slider-bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 4%;
+}
+#one{
+    color:red;
+    font-size: 55px;
+    width: 100%;
+}
+#two{
+    color: navy;
+    font-size: 55px;
+    margin-top: 20px;
+}
+#three{
+    color: navy;
+    font-size: 55px;
+    margin-top: 7px;
+}
+.content{
+    width: 50%;
+    line-height: 35px;
+}
+.col{
+    color:red;
+}
+#button{
+    color:white;
+    background-color: red;
+    border: none;
+    margin-top: 10px;
+    width: 150px;
+    padding: 15px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.content p{
+    margin-top: 20px;
+    font-size: 20px;
+}
+#button:hover{
+    background-color:transparent;
+    border: 1px solid red;
+    color: black;
+}
+
+.container-fluid{
+    max-width: 900px;
+    margin: auto;
+}
+
+.product-section{
+    padding: 2% 0;
+}
+.product-section h1{
+    font-family: 'Times New Roman';
+    font-size: 4rem;
+    text-align: center;
+    position: relative;
+}
+
+.product-section h1::after
+{
+    content: '';
+    border: 2px solid rgba(229, 34, 34, 0.738);
+    position: absolute;
+    width: 80px;
+    top: 80px;
+    left: 45%;
+}
+
+.row{
+    padding: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2%;
+    text-align: center; 
+}
+.col-1,.col-2,.col-3{
+    background-color: #0A2240;
+    width: 100%;
+    height: 280px;
+    border-radius: 7px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.8rem;
+}
+.row i{
+    font-size: 3.5rem;
+}
+.newArrival{
+    min-height: 90vh;
+    padding: 2rem 0;
+    margin: 0.5rem 0;
+    width: 100%;
+    background-image:url('../Images/arrival-bg.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.arrival-content{
+    width: 50%;
+    line-height: 3rem;
+}
+
+.arrival-content h1{
+    font-family: 'Times New Roman';
+    font-size: 3rem;
+    color: #0A2240;
+    margin: 10px 0;
+}
+.arrival-content p{
+    font-size: 20px;
+}
+.card
+{
+    width: 100%;
+    height: 320px;
+    border-radius: 7px;
+    padding: 10px 10px;
+    box-shadow: 2px 5px 5px  rgba(0, 0, 0, 0.342);
+    overflow: hidden;
+    transition: all 0.5s;
+    
+}
+.card-content
+{
+    background-color: rgba(108, 117, 250, 0.147);
+    height: 100%;
+    width: 100%;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 10px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+.image{
+    width: 60%;
+    height: 60%;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+}
+.card-hover
+{
+    background-color: rgba(255, 228, 196, 0.099);
+    height: 100%;
+    width: 100%;
+    border-radius: 7px;
+    transition: all 0.5s;
+    position: absolute;
+    top: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    line-height: 2.5rem;
+}
+
+#s2{
+    background-color: orangered;
+    color: white;
+    font-weight: 700;
+    width: 100%;
+    border: none;
+    height: 30px;
+}
+ #s2:hover{
+    background-color: orangered;
+    cursor: pointer;
+ }
+#btn4,#btn5{
+    width: 10vw;
+    padding: 0.5rem;
+    border-radius: 7px;
+    border: 1px solid rgba(235, 88, 88, 0.624);
+    background-color: rgba(238, 36, 36, 0.881);
+    color: white;
+    margin-bottom: 2px;
+    transition: all 0.5s;
+}
+#btn5{
+    background-color: black;
+    border: none;
+}
+
+.card:hover .card-hover {
+    top: 0;
+    cursor: pointer;
+}
+#btn4:hover{
+    background-color: transparent;
+    border: 1px solid rgba(238, 36, 36, 0.881);
+    cursor: pointer;
+}
+#btn5:hover
+{
+    background-color: transparent;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.row-1{
+    margin: 3rem 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.card:hover .image>img{
+    transform: scale(110%);
+}
+.viewmore{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.subscribe-section{
+    
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg,#e1e6f3ee,#e2dddd);
+    line-height: 2.5rem;
+}
+
+.subscribe-box{
+    text-align: center;
+    padding: 60px 80px;
+    background: transparent;
+}
+.subscribe-box p{
+    margin-bottom: 1.5rem;
+}
+.subscribe-box h1{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.email-input{
+    width: 420px;
+    padding: 18px 22px;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px (0,0,0,0,0.07);
+}
+.subscribe-btn{
+    border: none;
+    outline: none;
+    padding: 16px 60px;
+    border-radius: 40px;
+    background: #ff4d4d;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor:pointer;
+    box-shadow: 0 8px 20px (0,0,0,0.15);
+    transition: transform 0.2s ease,box-shadow 0.2s ease;
+}
+.subscribe-btn:hover{
+    transform: translateY(2px);
+    box-shadow: 0 10px 25px (0,0,0,0.2);
+}
+.customers{
+    width: 100%;
+    text-align: center;
+    padding: 4rem 1rem;
+    line-height: 2.5rem;
+}
+.customers img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+.customers h1{
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+.footer{
+    background: linear-gradient(45deg,#e1e6f3ee,#e2dddd);
+    padding: 3rem 0;
+    line-height: 1.5rem;
+}
+.footer-content
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.fone{
+    width: 30%;
+    text-align: left;
+    line-height: 2.5rem;
+}
+.fone img{
+    width: 15rem;
+}
+.newsletter{
+    width: 30%;
+    height: 50px;
+    line-height: 2;
+}
+input[type="email"]{
+    padding: 12px 12px;
+    width: 250px;
+    font-size: 16px;
+    border: 2px solid #555;
+    border-radius:5px ;
+   
+}
+
+button{
+    padding: 12px 12px;
+    background-color:#e05555;
+    color: white; 
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #e05555;
+}
+.patent{
+    background-color: rgba(0, 0, 0, 0.808);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.miniform{
+    display: flex;
+
+}
+.miniform input{
+ background-color: transparent;
+ height: 30px;
+ border: none;
+ padding: 5px;
+}
+.miniform input[type="button"]
+{
+    background-color: #e05555;
+    color: white;
+    font-weight: 700;
+}
+.miniform input[type="button"]:hover{
+    background-color: #ff4d4d;
+    cursor: pointer;
+}
+.miniform input[type="text"]
+{
+    border: 1px solid #e05555;
+}
+.miniform input[type="text"]:is(:hover, :focus)
+{
+    border-color: #0A2240;
+    outline-color: rgba(0, 0, 255, 0.63);
+    outline-offset: 3px;
+}
+/* products grid page */
